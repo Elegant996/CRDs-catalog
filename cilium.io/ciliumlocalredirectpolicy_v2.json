@@ -241,6 +241,11 @@
           },
           "type": "object",
           "additionalProperties": false
+        },
+        "skipRedirectFromBackend": {
+          "default": false,
+          "description": "SkipRedirectFromBackend indicates whether traffic matching RedirectFrontend from RedirectBackend should skip redirection, and hence the traffic will be forwarded as-is.",
+          "type": "boolean"
         }
       },
       "required": [
